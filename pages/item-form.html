@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Управління об'єктом ресурсу | Форма</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <script type="module" src="../js/main.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-container">
+            <button class="menu-toggle" aria-expanded="false">☰ Меню</button>
+            
+            <nav class="site-nav">
+                <ul class="nav-list">
+                    <li><a href="../index.html" class="nav-link">Головна</a></li>
+                    <li><a href="/pages/catalog.html" class="nav-link">Адмін-Каталог</a></li>
+                    <li><a href="/pages/item-form.html" class="nav-link">Додати/Редагувати Запис</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle">🌙 Темна тема</button>
+                <button class="server-toggle" id="serverToggle">Перейти на Локальний</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container" style="max-width: 700px;">
+        <section class="card">
+            <h1 id="formTitle">Створити новий компонент</h1>
+            <form id="itemForm" novalidate style="margin-top: 20px;">
+                <input type="hidden" id="itemId" value="">
+
+                <div class="form-group">
+                    <label for="itemTitle">Назва / Модель комплектуючого:</label>
+                    <input type="text" id="itemTitle" placeholder="Наприклад: AMD Ryzen 7 7800X3D">
+                    <span class="error-msg" id="titleErr" style="color: #e53e3e; font-size: 13px; display: block; margin-top: 4px;"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="itemCategory">Категорія заліза:</label>
+                    <select id="itemCategory">
+                        <option value="cpu">Процесори (CPU)</option>
+                        <option value="gpu">Відеокарти (GPU)</option>
+                        <option value="motherboard">Материнські плати</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="itemStatus">Статус відображення ресурсу:</label>
+                    <select id="itemStatus">
+                        <option value="published">Published (Опубліковано)</option>
+                        <option value="draft">Draft (Чернетка)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="itemPrice">Орієнтовна вартість (₴):</label>
+                    <input type="number" id="itemPrice" placeholder="Введіть ціну в гривнях">
+                    <span class="error-msg" id="priceErr" style="color: #e53e3e; font-size: 13px; display: block; margin-top: 4px;"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="itemDesc">Технічний опис специфікацій:</label>
+                    <textarea id="itemDesc" rows="4" placeholder="Напишіть детальний опис заліза..."></textarea>
+                    <span class="error-msg" id="descErr" style="color: #e53e3e; font-size: 13px; display: block; margin-top: 4px;"></span>
+                </div>
+
+                <div style="display: flex; gap: 15px; margin-top: 25px;">
+                    <button type="submit" class="submit-btn" style="flex: 2;">Зберегти на сервер</button>
+                    <a href="catalog.html" class="submit-btn" style="flex: 1; background: #627d98; text-decoration: none; text-align: center; line-height: 1.6; padding: 12px 0;">Назад до списку</a>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="currentYear"></span> Іван Терещенко. REST API Form Management.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

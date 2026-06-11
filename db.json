@@ -1,0 +1,77 @@
+{
+  "items": [
+    {
+      "title": "AMD Ryzen 7 7800X3D",
+      "category": "cpu",
+      "status": "published",
+      "price": 16500,
+      "description": "Найкращий ігровий процесор на архітектурі Zen 4 із технологією 3D V-Cache.",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "title": "NVIDIA RTX 4070 Ti Super",
+      "category": "gpu",
+      "status": "published",
+      "price": 38000,
+      "description": "Потужна відеокарта з 16 ГБ відеопам'яті для геймінгу та роботи з ШІ."
+    },
+    {
+      "id": "3",
+      "title": "ASUS TUF B650-PLUS WIFI",
+      "category": "motherboard",
+      "status": "published",
+      "price": 8200,
+      "description": "Надійна материнська плата на сокеті AM5 з потужною системою живлення VRM."
+    },
+    {
+      "id": "4",
+      "title": "Intel Core i7-14700K",
+      "category": "cpu",
+      "status": "draft",
+      "price": 17200,
+      "description": "Гібридний процесор для складних обчислень, рендерингу відео та стримінгу."
+    },
+    {
+      "id": "5",
+      "title": "AMD Ryzen 5 7600X",
+      "category": "cpu",
+      "status": "published",
+      "price": 9400,
+      "description": "Оптимальний шестиядерний чіп для збалансованих робочих та ігрових станцій."
+    },
+    {
+      "id": "6",
+      "title": "NVIDIA RTX 4060 Ti 8GB",
+      "category": "gpu",
+      "status": "published",
+      "price": 18500,
+      "description": "Енергоефективна відеокарта для стабільного геймінгу у Full HD роздільній здатності."
+    },
+    {
+      "id": "7",
+      "title": "MSI MAG B650 TOMAHAWK",
+      "category": "motherboard",
+      "status": "published",
+      "price": 9100,
+      "description": "Преміальна плата з відмінним охолодженням M.2 накопичувачів."
+    },
+    {
+      "id": "8",
+      "title": "GIGABYTE B650 AORUS ELITE",
+      "category": "motherboard",
+      "status": "draft",
+      "price": 8900,
+      "description": "Плата з білим дизайном та швидкісним інтерфейсом BIOS."
+    },
+    {
+      "title": "Intel Core i9-14900K",
+      "category": "cpu",
+      "status": "published",
+      "price": 24000,
+      "description": "Флагманський процесор Intel 14-го покоління, 24 ядра, 32 потоки.",
+      "id": "RMbz8rXBpL0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
